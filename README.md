@@ -44,23 +44,19 @@ Student Performance and Result Analytics is a data analysis project developed us
 
 
 
-📂 Dataset Description
-   
+📂 Dataset Information
 
-   The dataset contains the following attributes:
-         |      Column Name      |               Description               |
-         | --------------------- | --------------------------------------- |
-         | Student Name          | Name of the student                     |
-         | Gender                | Gender of the student                   |
-         | DOB                   | Date of Birth                           |
-         | Phone Number          | Contact Number                          |
-         | Java                  | Marks obtained in Java                  |
-         | Python                | Marks obtained in Python                |
-         | C++                   | Marks obtained in C++                   |
-         | Computer Architecture | Marks obtained in Computer Architecture |
-         | Total                 | Total marks obtained                    |
-         | Rank                  | Student rank based on total marks       |
 
+      The dataset contains the following fields:
+
+         📌 Student Name
+
+         📌 Python Marks
+
+         📌 C++ Marks
+
+         📌 Java Marks
+         
 
     
  ✨ Methodology
@@ -70,7 +66,7 @@ Student Performance and Result Analytics is a data analysis project developed us
     
           - Student performance data is collected and stored in CSV/Excel format.
  
-   📌  Data Cleaning
+    📌 Data Cleaning
    
           The dataset is checked for:
                 - Missing values,
